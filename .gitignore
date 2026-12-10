@@ -1,0 +1,17 @@
+# dependencies and build output
+node_modules
+.next
+out
+
+# audit, plans and source originals stay local (never deployed)
+docs/
+qa-shots
+.taste-skill
+
+# local tooling (needs dev-only packages: sharp, ffmpeg-static, playwright-core)
+scripts/
+
+# misc
+*.log
+.env*
+.vercel

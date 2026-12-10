@@ -1,0 +1,7 @@
+docs
+scripts
+qa-shots
+.taste-skill
+*.log
+.env*
+.vercel

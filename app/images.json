@@ -1,0 +1,610 @@
+{
+ "hero-shala": {
+  "w": 1920,
+  "h": 1280,
+  "srcs": [
+   {
+    "src": "/images/hero-shala-1280.webp",
+    "w": 1280
+   },
+   {
+    "src": "/images/hero-shala-1920.webp",
+    "w": 1920
+   }
+  ]
+ },
+ "hero-fire": {
+  "w": 1920,
+  "h": 1282,
+  "srcs": [
+   {
+    "src": "/images/hero-fire-1280.webp",
+    "w": 1280
+   },
+   {
+    "src": "/images/hero-fire-1920.webp",
+    "w": 1920
+   }
+  ]
+ },
+ "hero-circle": {
+  "w": 2000,
+  "h": 1240,
+  "srcs": [
+   {
+    "src": "/images/hero-circle-1280.webp",
+    "w": 1280
+   },
+   {
+    "src": "/images/hero-circle-1920.webp",
+    "w": 1920
+   }
+  ]
+ },
+ "hero-villa": {
+  "w": 2000,
+  "h": 1333,
+  "srcs": [
+   {
+    "src": "/images/hero-villa-1280.webp",
+    "w": 1280
+   },
+   {
+    "src": "/images/hero-villa-1920.webp",
+    "w": 1920
+   }
+  ]
+ },
+ "t200-main": {
+  "w": 2000,
+  "h": 2000,
+  "srcs": [
+   {
+    "src": "/images/t200-main-900.webp",
+    "w": 900
+   },
+   {
+    "src": "/images/t200-main-1400.webp",
+    "w": 1400
+   }
+  ]
+ },
+ "t200-inset": {
+  "w": 1500,
+  "h": 1071,
+  "srcs": [
+   {
+    "src": "/images/t200-inset-480.webp",
+    "w": 480
+   }
+  ]
+ },
+ "t300-main": {
+  "w": 1920,
+  "h": 1280,
+  "srcs": [
+   {
+    "src": "/images/t300-main-900.webp",
+    "w": 900
+   },
+   {
+    "src": "/images/t300-main-1400.webp",
+    "w": 1400
+   }
+  ]
+ },
+ "t300-inset": {
+  "w": 1500,
+  "h": 1071,
+  "srcs": [
+   {
+    "src": "/images/t300-inset-480.webp",
+    "w": 480
+   }
+  ]
+ },
+ "t100-main": {
+  "w": 2271,
+  "h": 1622,
+  "srcs": [
+   {
+    "src": "/images/t100-main-900.webp",
+    "w": 900
+   },
+   {
+    "src": "/images/t100-main-1400.webp",
+    "w": 1400
+   }
+  ]
+ },
+ "t100-inset": {
+  "w": 1500,
+  "h": 1071,
+  "srcs": [
+   {
+    "src": "/images/t100-inset-480.webp",
+    "w": 480
+   }
+  ]
+ },
+ "tsound-main": {
+  "w": 1920,
+  "h": 1283,
+  "srcs": [
+   {
+    "src": "/images/tsound-main-900.webp",
+    "w": 900
+   },
+   {
+    "src": "/images/tsound-main-1400.webp",
+    "w": 1400
+   }
+  ]
+ },
+ "tsound-inset": {
+  "w": 1500,
+  "h": 1500,
+  "srcs": [
+   {
+    "src": "/images/tsound-inset-480.webp",
+    "w": 480
+   }
+  ]
+ },
+ "t5day-main": {
+  "w": 1920,
+  "h": 1280,
+  "srcs": [
+   {
+    "src": "/images/t5day-main-900.webp",
+    "w": 900
+   },
+   {
+    "src": "/images/t5day-main-1400.webp",
+    "w": 1400
+   }
+  ]
+ },
+ "t5day-inset": {
+  "w": 1500,
+  "h": 1071,
+  "srcs": [
+   {
+    "src": "/images/t5day-inset-480.webp",
+    "w": 480
+   }
+  ]
+ },
+ "tdaily-main": {
+  "w": 1600,
+  "h": 1067,
+  "srcs": [
+   {
+    "src": "/images/tdaily-main-900.webp",
+    "w": 900
+   },
+   {
+    "src": "/images/tdaily-main-1400.webp",
+    "w": 1400
+   }
+  ]
+ },
+ "tdaily-inset": {
+  "w": 2000,
+  "h": 2000,
+  "srcs": [
+   {
+    "src": "/images/tdaily-inset-480.webp",
+    "w": 480
+   }
+  ]
+ },
+ "day-tea": {
+  "w": 1500,
+  "h": 1071,
+  "srcs": [
+   {
+    "src": "/images/day-tea-720.webp",
+    "w": 720
+   }
+  ]
+ },
+ "day-asana": {
+  "w": 2000,
+  "h": 2000,
+  "srcs": [
+   {
+    "src": "/images/day-asana-720.webp",
+    "w": 720
+   },
+   {
+    "src": "/images/day-asana-1100.webp",
+    "w": 1100
+   }
+  ]
+ },
+ "day-kriya": {
+  "w": 1500,
+  "h": 1071,
+  "srcs": [
+   {
+    "src": "/images/day-kriya-720.webp",
+    "w": 720
+   }
+  ]
+ },
+ "day-meal": {
+  "w": 1500,
+  "h": 1072,
+  "srcs": [
+   {
+    "src": "/images/day-meal-720.webp",
+    "w": 720
+   }
+  ]
+ },
+ "day-sutras": {
+  "w": 1500,
+  "h": 1071,
+  "srcs": [
+   {
+    "src": "/images/day-sutras-720.webp",
+    "w": 720
+   }
+  ]
+ },
+ "day-discussion": {
+  "w": 1500,
+  "h": 1071,
+  "srcs": [
+   {
+    "src": "/images/day-discussion-720.webp",
+    "w": 720
+   }
+  ]
+ },
+ "day-lab": {
+  "w": 1500,
+  "h": 1071,
+  "srcs": [
+   {
+    "src": "/images/day-lab-720.webp",
+    "w": 720
+   }
+  ]
+ },
+ "day-texts": {
+  "w": 1500,
+  "h": 1071,
+  "srcs": [
+   {
+    "src": "/images/day-texts-720.webp",
+    "w": 720
+   }
+  ]
+ },
+ "day-meditation": {
+  "w": 1920,
+  "h": 1280,
+  "srcs": [
+   {
+    "src": "/images/day-meditation-720.webp",
+    "w": 720
+   }
+  ]
+ },
+ "day-evening": {
+  "w": 1920,
+  "h": 1282,
+  "srcs": [
+   {
+    "src": "/images/day-evening-720.webp",
+    "w": 720
+   }
+  ]
+ },
+ "day-self": {
+  "w": 2271,
+  "h": 1622,
+  "srcs": [
+   {
+    "src": "/images/day-self-720.webp",
+    "w": 720
+   }
+  ]
+ },
+ "day-dinner": {
+  "w": 1600,
+  "h": 1068,
+  "srcs": [
+   {
+    "src": "/images/day-dinner-720.webp",
+    "w": 720
+   }
+  ]
+ },
+ "room-suite": {
+  "w": 2000,
+  "h": 1333,
+  "srcs": [
+   {
+    "src": "/images/room-suite-900.webp",
+    "w": 900
+   },
+   {
+    "src": "/images/room-suite-1400.webp",
+    "w": 1400
+   }
+  ]
+ },
+ "room-luxury": {
+  "w": 2000,
+  "h": 1333,
+  "srcs": [
+   {
+    "src": "/images/room-luxury-900.webp",
+    "w": 900
+   },
+   {
+    "src": "/images/room-luxury-1400.webp",
+    "w": 1400
+   }
+  ]
+ },
+ "room-openbamboo": {
+  "w": 2000,
+  "h": 1333,
+  "srcs": [
+   {
+    "src": "/images/room-openbamboo-900.webp",
+    "w": 900
+   },
+   {
+    "src": "/images/room-openbamboo-1400.webp",
+    "w": 1400
+   }
+  ]
+ },
+ "room-treehouse": {
+  "w": 1068,
+  "h": 1200,
+  "srcs": [
+   {
+    "src": "/images/room-treehouse-900.webp",
+    "w": 900
+   }
+  ]
+ },
+ "room-deluxe": {
+  "w": 2000,
+  "h": 1259,
+  "srcs": [
+   {
+    "src": "/images/room-deluxe-900.webp",
+    "w": 900
+   },
+   {
+    "src": "/images/room-deluxe-1400.webp",
+    "w": 1400
+   }
+  ]
+ },
+ "room-shared": {
+  "w": 2000,
+  "h": 1266,
+  "srcs": [
+   {
+    "src": "/images/room-shared-900.webp",
+    "w": 900
+   },
+   {
+    "src": "/images/room-shared-1400.webp",
+    "w": 1400
+   }
+  ]
+ },
+ "villa-harmony": {
+  "w": 2000,
+  "h": 1333,
+  "srcs": [
+   {
+    "src": "/images/villa-harmony-480.webp",
+    "w": 480
+   }
+  ]
+ },
+ "villa-sky": {
+  "w": 2000,
+  "h": 1333,
+  "srcs": [
+   {
+    "src": "/images/villa-sky-480.webp",
+    "w": 480
+   }
+  ]
+ },
+ "villa-mela": {
+  "w": 2000,
+  "h": 2000,
+  "srcs": [
+   {
+    "src": "/images/villa-mela-480.webp",
+    "w": 480
+   }
+  ]
+ },
+ "teacher-simon": {
+  "w": 426,
+  "h": 426,
+  "srcs": [
+   {
+    "src": "/images/teacher-simon-420.webp",
+    "w": 420
+   }
+  ]
+ },
+ "teacher-dipali": {
+  "w": 564,
+  "h": 564,
+  "srcs": [
+   {
+    "src": "/images/teacher-dipali-420.webp",
+    "w": 420
+   }
+  ]
+ },
+ "teacher-shailesh": {
+  "w": 920,
+  "h": 920,
+  "srcs": [
+   {
+    "src": "/images/teacher-shailesh-420.webp",
+    "w": 420
+   }
+  ]
+ },
+ "teacher-dharma": {
+  "w": 434,
+  "h": 434,
+  "srcs": [
+   {
+    "src": "/images/teacher-dharma-420.webp",
+    "w": 420
+   }
+  ]
+ },
+ "teacher-made": {
+  "w": 514,
+  "h": 514,
+  "srcs": [
+   {
+    "src": "/images/teacher-made-420.webp",
+    "w": 420
+   }
+  ]
+ },
+ "community": {
+  "w": 1144,
+  "h": 1144,
+  "srcs": [
+   {
+    "src": "/images/community-480.webp",
+    "w": 480
+   }
+  ]
+ },
+ "v-week1": {
+  "w": 406,
+  "h": 720,
+  "srcs": [
+   {
+    "src": "/images/v-week1-406.webp",
+    "w": 406
+   }
+  ]
+ },
+ "v-worth": {
+  "w": 406,
+  "h": 720,
+  "srcs": [
+   {
+    "src": "/images/v-worth-406.webp",
+    "w": 406
+   }
+  ]
+ },
+ "v-300": {
+  "w": 406,
+  "h": 720,
+  "srcs": [
+   {
+    "src": "/images/v-300-406.webp",
+    "w": 406
+   }
+  ]
+ },
+ "v-sound": {
+  "w": 406,
+  "h": 720,
+  "srcs": [
+   {
+    "src": "/images/v-sound-406.webp",
+    "w": 406
+   }
+  ]
+ },
+ "v-camille": {
+  "w": 406,
+  "h": 720,
+  "srcs": [
+   {
+    "src": "/images/v-camille-406.webp",
+    "w": 406
+   }
+  ]
+ },
+ "v-monica": {
+  "w": 406,
+  "h": 720,
+  "srcs": [
+   {
+    "src": "/images/v-monica-406.webp",
+    "w": 406
+   }
+  ]
+ },
+ "v-life": {
+  "w": 406,
+  "h": 720,
+  "srcs": [
+   {
+    "src": "/images/v-life-406.webp",
+    "w": 406
+   }
+  ]
+ },
+ "graduation": {
+  "w": 1500,
+  "h": 1000,
+  "srcs": [
+   {
+    "src": "/images/graduation-640.webp",
+    "w": 640
+   }
+  ]
+ },
+ "book-group": {
+  "w": 1536,
+  "h": 1536,
+  "srcs": [
+   {
+    "src": "/images/book-group-900.webp",
+    "w": 900
+   }
+  ]
+ },
+ "logo": {
+  "w": 500,
+  "h": 500,
+  "srcs": [
+   {
+    "src": "/images/logo-96.webp",
+    "w": 96
+   },
+   {
+    "src": "/images/logo-192.webp",
+    "w": 192
+   }
+  ]
+ },
+ "accreditation": {
+  "w": 522,
+  "h": 263,
+  "srcs": [
+   {
+    "src": "/images/accreditation-522.webp",
+    "w": 522
+   }
+  ]
+ }
+}
